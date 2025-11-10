@@ -15,5 +15,5 @@ A scheduling application designed for small restaurants and service businesses t
 
 ## Team
 - James Mason Fowler-Valdez
-- Hector 
-- Teammate 3
+- Hector Gomez
+- Jacob Yount

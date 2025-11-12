@@ -1,1 +1,1 @@
-[Smart Scheduling System for Restaurants.pdf](https://github.com/user-attachments/files/23506861/Smart.Scheduling.System.for.Restaurants.pdf)
+[Smart Scheduling System for Restaurants.zip](https://github.com/user-attachments/files/23506904/Smart.Scheduling.System.for.Restaurants.zip)

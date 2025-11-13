@@ -6,9 +6,9 @@ University of the Incarnate Word - Fall 2025
 ### Group Members:
 > James Mason Fowler-Valdez (Project Manager)
 
-> Hector Gomez Jr. (Lead Developer )
+> Hector Gomez Jr. (Lead Developer)
 
-> Jacob Yount (Data Analyst )
+> Jacob Yount (Data Analyst)
 
 ### Executive Summary 
 The Smart Scheduling System project aims to address operational inefficiencies, scheduling conflicts, and communication breakdowns that occur frequently within small restaurants and catering businesses. Based on five in-depth interviews with restaurant managers and owners in the San Antonio area, our team identified common pain points such as inconsistent scheduling, staff turnover, and lack of integration between inventory, vendor deliveries, and staffing availability. 

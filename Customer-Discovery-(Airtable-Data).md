@@ -15,7 +15,7 @@ We conducted fifteen interviews with restaurant managers and owners in San Anton
 4. Schedule conflicts due to vendor delivery times  
 5. No integration between inventory status and staffing levels  
 
-## Supporting Quotes (Optional)
+## Supporting Quotes
 - “Half my scheduling conflicts come from last-minute changes I can’t communicate fast.”  
 - “Inventory arrives whenever, and that messes with staff timing.”  
 

@@ -8,7 +8,7 @@
 - Revenue Streams: TBD (subscription assumed)
 
 ## Validated BMC (After Interviews)
-Based on insights from 5 local interviews:
+Based on insights from 15 local interviews:
 
 ### Key Updates:
 - Added value: Inventory + vendor delivery integration  

@@ -149,3 +149,70 @@ This page contains all technical design artifacts for the Smart Scheduling Syste
 
 ## 5. Use Case Diagrams
 *(Optional but looks very professional)*
+
+
+
+erDiagram
+    BUSINESS {
+      int BusinessID PK
+      string Name
+      string Type
+      string Location
+    }
+    EMPLOYEE {
+      int EmployeeID PK
+      string Name
+      string Role
+      string Phone
+      string Availability
+      string TrainingStatus
+    }
+    SCHEDULE {
+      int ShiftID PK
+      int EmployeeID FK
+      date Date
+      time StartTime
+      time EndTime
+      string Status
+    }
+    TRAINING {
+      int TrainingID PK
+      int EmployeeID FK
+      string ModuleName
+      string Status
+    }
+    NOTIFICATION {
+      int NotifyID PK
+      int EmployeeID FK
+      string Message
+      datetime Timestamp
+    }
+    VENDOR {
+      int VendorID PK
+      string VendorName
+      string ContactInfo
+      float ReliabilityScore
+    }
+    INVENTORY {
+      int ItemID PK
+      int VendorID FK
+      string ItemName
+      int Quantity
+      int ReorderPoint
+      int WasteAmount
+    }
+    FORECAST {
+      int ForecastID PK
+      int BusinessID FK
+      string ForecastType
+      string InputData
+      string OutputData
+    }
+
+    BUSINESS ||--o{ EMPLOYEE : employs
+    EMPLOYEE ||--o{ SCHEDULE : "has"
+    EMPLOYEE ||--o{ TRAINING : "completes"
+    EMPLOYEE ||--o{ NOTIFICATION : "receives"
+    VENDOR ||--o{ INVENTORY : supplies
+    BUSINESS ||--o{ FORECAST : "requests"
+    INVENTORY ||--o{ FORECAST : "feeds"

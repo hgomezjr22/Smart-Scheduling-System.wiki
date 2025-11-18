@@ -1,12 +1,12 @@
 # Customer Discovery & Interview Insights
 
 ## Overview
-We conducted five interviews with restaurant managers and owners in San Antonio to identify key problems related to scheduling, communication, and inventory coordination.
+We conducted fifteen interviews with restaurant managers and owners in San Antonio area to identify key problems related to scheduling, communication, and inventory coordination.
 
 ## Interview Data Summary
-- Total Interviews: 5
+- Total Interviews: 15
 - Business Types: Small restaurants, catering services
-- Roles Interviewed: Managers, owners
+- Roles Interviewed: Managers, owners, employees
 
 ## Key Pain Points Identified
 1. Inconsistent scheduling and last-minute changes  
@@ -21,3 +21,4 @@ We conducted five interviews with restaurant managers and owners in San Antonio 
 
 ## Connection to Our Value Proposition
 These insights directly shaped our hypotheses and the features of the Smart Scheduling System, including automated scheduling, communication tools, and inventory integration.
+

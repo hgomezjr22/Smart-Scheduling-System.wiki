@@ -3,13 +3,141 @@
 This page contains all technical design artifacts for the Smart Scheduling System.
 
 ## 1. ERD (Entity-Relationship Diagram)
-*(Insert image or link)*
+```text
++----------------+        1         *      +----------------+
+|    Employee    |-------------------------|     Schedule   |
++----------------+                         +----------------+
+| EmployeeID PK  |                         | ShiftID PK     |
+| Name           |                         | EmployeeID FK  |
+| Role           |                         | Date           |
+| Availability   |                         | StartTime      |
+| Phone          |                         | EndTime        |
+| TrainingStatus |                         | Status         |
++----------------+                         +----------------+
+        | 1                                             ^
+        |                                               |
+        | *                                             | *
++----------------+                         +----------------+
+|   Training     |                         | Notifications |
++----------------+                         +----------------+
+| TrainingID PK  |                         | NotifyID PK    |
+| EmployeeID FK  |                         | EmployeeID FK  |
+| ModuleName     |                         | Message        |
+| Status         |                         | Timestamp      |
++----------------+                         +----------------+
+
++----------------+        1         *      +----------------+
+|    Vendor      |-------------------------|    Inventory   |
++----------------+                         +----------------+
+| VendorID PK    |                         | ItemID PK      |
+| VendorName     |                         | VendorID FK    |
+| ContactInfo    |                         | ItemName       |
+| Reliability    |                         | Quantity       |
++----------------+                         | ReorderPoint   |
+                                          | WasteAmount    |
+                                          +----------------+
+
++----------------+        1         *      +----------------+
+|    Business    |-------------------------|    Forecast    |
++----------------+                         +----------------+
+| BusinessID PK  |                         | ForecastID PK  |
+| Name           |                         | BusinessID FK  |
+| Type           |                         | ForecastType   |
+| Location       |                         | InputData      |
++----------------+                         | OutputData     |
+                                          +----------------+
+```
+
 
 ## 2. Data Flow Diagram (DFD)
-*(Insert image or link)*
+```text
+                +---------------------------+
+                |        Employees          |
+                +---------------------------+
+                            |
+                            | Availability, Requests
+                            v
+                      +-----------+
+                      | Scheduling|
+                      |  Service  |
+                      +-----------+
+                            |
+                            | Published Schedule
+                            v
+                    +------------------+
+                    | Notifications    |
+                    | & Messaging      |
+                    +------------------+
+                            ^
+                            |
+                            | Alerts, Updates
+                            |
++----------------+       +----------+      +----------------+
+| Inventory      |<----->|  API     |<---->|   Manager      |
+| Service        |       | Gateway  |      |   Dashboard    |
++----------------+       +----------+      +----------------+
+       ^                        ^
+       |                        |
+       | Vendor Data            | Forecast Input
+       |                        |
++----------------+        +------------+
+| Vendor System  |        | Analytics  |
+| Deliveries     |        | Engine     |
++----------------+        +------------+
+                                |
+                                | Predictions
+                                v
+                         +--------------+
+                         | Forecasting  |
+                         |     AI       |
+                         +--------------+
+```
+
 
 ## 3. System Architecture Diagram
-*(Insert architecture diagram)*
+```text
+                        +----------------------+
+                        |      Frontend        |
+                        |  (Web / Mobile App)  |
+                        +----------+-----------+
+                                   |
+                                   | HTTP Requests
+                                   v
+                           +---------------+
+                           |  API Gateway  |
+                           +------+--------+
+                                  |
+     +----------------------------+----------------------------+
+     |                            |                            |
+     v                            v                            v
++------------+             +--------------+             +---------------+
+| Scheduling |             | Inventory    |             | Notification  |
+|  Service   |             |   Service    |             |   Service     |
++------------+             +--------------+             +---------------+
+     |                            |                            |
+     | Schedule Data              | Inventory Data             | Alerts
+     |                            |                            |
+     +----------------------------+----------------------------+
+                                   |
+                                   v
+                         +-----------------------+
+                         |   Central Database    |
+                         |  (PostgreSQL / SQL)   |
+                         +------------+----------+
+                                      |
+                                      | ETL
+                                      v
+                           +----------------------+
+                           |   Analytics Engine   |
+                           +----------+-----------+
+                                      |
+                                      | Input Data
+                                      v
+                               +-----------------+
+                               | Forecasting AI  |
+                               +-----------------+
+```
+
 
 ## 4. User Interface Wireframes
 - Login Screen  

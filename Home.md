@@ -1,4 +1,4 @@
-# Smart Scheduling System for Restaurants
+# Smart Scheduling System for Busniesses
 ### CIS 4390 Capstone – University of the Incarnate Word (Fall 2025)
 
 Welcome to the official Wiki for the **Smart Scheduling System** capstone project. This Wiki serves as the complete documentation hub for our project, containing:

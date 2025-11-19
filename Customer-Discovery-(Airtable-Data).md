@@ -1,82 +1,106 @@
-# Customer Discovery
+# 🟦 Customer Discovery
 
 ## Overview
-Between September 30 and October 9, our team interviewed 15+ business owners and managers across restaurants, catering services, automotive shops, healthcare clinics, and senior care facilities. Despite being in different industries, nearly all interviewees shared the same operational challenges: staffing reliability, scheduling issues, inventory waste, vendor delays, and disconnected systems.
+Between **September 30 and October 9**, our team interviewed **15+ business owners and managers** across:
 
-This section summarizes the key insights, themes, and patterns discovered.
+- Restaurants  
+- Catering services  
+- Automotive shops  
+- Healthcare clinics  
+- Senior care facilities  
+
+Despite industry differences, nearly all interviewees shared the same operational challenges: **staffing reliability, scheduling issues, inventory waste, vendor delays, and disconnected systems**.
+
+This section summarizes the **key insights, themes, and patterns** discovered.
 
 ---
 
-## Common Themes Across All Interviews
+## 🔹 Common Themes Across All Interviews
 
-### **1. Staffing & Scheduling Problems**
-- High staff turnover (restaurants, catering, healthcare)
-- Schedule gaps causing slow service or lost business
-- Managers forced to manually fix last-minute staffing issues
+### 1️⃣ Staffing & Scheduling Problems
+- High staff turnover (restaurants, catering, healthcare)  
+- Schedule gaps causing slow service or lost business  
+- Managers manually fixing last-minute staffing issues  
 - Accountability issues when managers aren’t present  
+
 **Examples:**  
-• Panchitos (Gabriel) — turnover causing schedule failures  
-• Avir at Boerne (Aryn) — staffing dependability  
-• Reliant Rehab (Michael) — complex daily schedule planning  
+| Business | Issue |
+|----------|-------|
+| Panchitos | Turnover causing schedule failures |
+| Avir at Boerne | Staffing dependability |
+| Reliant Rehab | Complex daily schedule planning |
 
 ---
 
-### **2. Training & Onboarding Inefficiencies**
-- Loss of time and money when employees quit
-- Lack of consistent training leads to customer safety risks
+### 2️⃣ Training & Onboarding Inefficiencies
+- Loss of time and money when employees quit  
+- Lack of consistent training leads to customer safety risks  
 - New employees take longer to reach full performance  
+
 **Examples:**  
-• Cottage Irish Pub (Anton) — inconsistent training impacts safety  
-• Restaurants reporting repeated retraining costs  
+| Business | Issue |
+|----------|-------|
+| Cottage Irish Pub | Inconsistent training impacts safety |
+| Restaurants (multiple) | Repeated retraining costs |
 
 ---
 
-### **3. Inventory & Vendor Management Issues**
+### 3️⃣ Inventory & Vendor Management Issues
 - Manual counts create waste  
 - Vendor delays disrupt service  
 - No unified system to forecast needs  
+
 **Examples:**  
-• Mama’s Cafe (Ashlyn) — unreliable vendor delivery  
-• Alamo Biscuit — waste from over-ordering pastries  
-• Prima’s Fruits — spoilage and last-minute supply changes  
+| Business | Issue |
+|----------|-------|
+| Mama’s Cafe | Unreliable vendor delivery |
+| Alamo Biscuit | Waste from over-ordering pastries |
+| Prima’s Fruits | Spoilage & last-minute supply changes |
 
 ---
 
-### **4. Communication Gaps**
+### 4️⃣ Communication Gaps
 - Staff not aligned on expectations  
 - Managers spend hours relaying messages  
 - No unified channel for updates or shift changes  
+
 **Examples:**  
-• Mama’s Cafe — inconsistent staff communication  
-• Events businesses — last-minute client changes hard to relay  
+| Business | Issue |
+|----------|-------|
+| Mama’s Cafe | Inconsistent staff communication |
+| Event businesses | Last-minute client changes hard to relay |
 
 ---
 
-### **5. Fragmented Tools & Systems**
-Managers are juggling:
+### 5️⃣ Fragmented Tools & Systems
+Managers juggle multiple tools:
+
 - POS systems  
 - Scheduling apps  
 - Spreadsheets  
 - Group chats  
 - Inventory tools  
 
-These tools don’t connect, causing:
+**Impact:**  
 - Duplicated work  
 - Miscommunication  
-- Slow decisions  
+- Slow decision-making  
+
 **Examples:**  
-• Ida-Claire (Casey) — systems don’t integrate  
-• Alamo Biscuit — systems partially connected but still inefficient  
+| Business | Issue |
+|----------|-------|
+| Ida-Claire | Systems don’t integrate |
+| Alamo Biscuit | Systems partially connected but still inefficient |
 
 ---
 
-## Summary of Customer Needs
+## 📌 Summary of Customer Needs
 Businesses want:
-- A reliable scheduling system  
-- A way to reduce turnover and training cost  
-- Integrated inventory + vendor visibility  
-- Better communication tools  
-- Forecasting to reduce waste and prevent understaffing  
 
-These needs directly shaped the BMC and system design.
+- A **reliable scheduling system**  
+- A way to **reduce turnover and training cost**  
+- **Integrated inventory + vendor visibility**  
+- **Better communication tools**  
+- **Forecasting to reduce waste and prevent understaffing**
 
+These insights directly shaped the **Business Model Canvas** and **system design**.

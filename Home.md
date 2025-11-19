@@ -12,7 +12,7 @@ Explore our project through the following sections:
 
 1. **[Project Proposal](Project_Proposal)** – Outlines the project goals, scope, and problem statement.  
 2. **[Customer Discovery](Customer_Discovery)** – Airtable interview data and insights from restaurant managers and staff.  
-3. **[Business Model Canvas (Guess vs Validated)](BMC_Guess_vs_Validated)** – Hypotheses vs. validated results.  
+3. **[Business Model Canvas (Guess vs Validated)](BMC---Guess-vs-Validated)** – Hypotheses vs. validated results.  
 4. **[System Design Documentation](System_Design_Documentation)** – ERD, DFD, Architecture Diagrams, Wireframes, and Use Cases.  
 5. **[Technical Documentation](Technical_Documentation)** – System architecture details, implementation notes, and developer instructions.  
 6. **[Weekly Implementation Log](Weekly_Implementation_Log)** – Chronological log of tasks, progress, and team contributions.  

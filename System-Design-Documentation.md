@@ -1,4 +1,4 @@
-# System Design Documentation
+# 🟦 System Design Documentation
 
 This page contains all technical design artifacts for the Smart Scheduling System.
 
@@ -149,10 +149,32 @@ This page contains all technical design artifacts for the Smart Scheduling Syste
 
 ## 5. Use Case Diagrams
 LEGEND:
-  Manager → UC1–UC5
-  Employee → UC6–UC8
-  UC4 triggers UC5 (alerts)
-  UC5 notifies both Manager and Employee
+ - Manager → UC1–UC5
+ - Employee → UC6–UC8
+ - UC4 triggers UC5 (alerts)
+ - UC5 notifies both Manager and Employee
+
+```text
+Manager
+ +----------------+ 
+ | Create Schedule| ----+
+ +----------------+     |
+                        v
+ +----------------+   +----------------+
+ | Assign Shifts  |-->| Send Alerts    |
+ +----------------+   +----------------+
+        ^
+        |
+Employee
+ +----------------+
+ | View Schedule  |
+ +----------------+
+        |
+        v
+ +----------------+
+ | Request Swap   |
+ +----------------+
+
 
 
 

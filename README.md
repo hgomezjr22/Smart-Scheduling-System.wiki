@@ -32,4 +32,4 @@ A web-based scheduling application designed for **small restaurants and service 
 ---
 
 ## Quick Overview
-This system was designed based on **interviews with local business partners** to identify scheduling pain points, staffing challenges, and communication gaps. The prototype focuses on **simplifying scheduling, improving staff management, and providing a unified interface for operations.**
+This system was designed based on **interviews with local restaurant partners** to identify scheduling pain points, staffing challenges, and communication gaps. The prototype focuses on **simplifying scheduling, improving staff management, and providing a unified interface for operations.**

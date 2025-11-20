@@ -32,3 +32,196 @@ Verify that new users can successfully create an account.
 
 ### **Actual Result:**  
 _To be completed during testing._
+
+---
+
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+## 🔵 Test Case X — [Title Here]
+
+**Objective:**  
+[Describe the purpose of the test.]
+
+**Prerequisites:**  
+- [List any required conditions before running the test.]
+
+---
+
+### **Steps:**
+
+1. [Step 1]  
+2. [Step 2]  
+3. [Step 3]  
+4. [Step 4]  
+5. [Add more steps as needed]
+
+---
+
+### **Expected Result:**  
+- [List expected outcomes]
+
+---
+
+### **Actual Result:**  
+_To be completed during testing._
+

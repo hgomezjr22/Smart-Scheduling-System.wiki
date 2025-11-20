@@ -35,7 +35,7 @@ _To be completed during testing._
 
 ---
 
-## 🔵 Test Case X — [Title Here]
+## 🔵 Test Case 2 — User Account Log In
 
 **Objective:**  
 [Describe the purpose of the test.]

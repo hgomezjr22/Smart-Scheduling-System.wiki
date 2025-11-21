@@ -2,6 +2,7 @@
 
 This page documents the technical components, architecture, and security considerations for the **Smart Scheduling System**.
 
+**Note: These API modules describe the intended future coded version. The current MVP uses Bubble.io workflows in place of API calls.**
 ---
 
 ## 1. API Endpoints (If building a backend)

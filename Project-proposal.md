@@ -13,6 +13,8 @@
 ## Executive Summary
 The Smart Scheduling System project addresses **operational inefficiencies, scheduling conflicts, and communication breakdowns** in small restaurants and catering businesses.  
 
+**The implementation for this semester is an MVP built in Bubble.io. The API and multi-service architecture shown here represent the long-term design.**
+
 Based on interviews with **5 restaurant managers in San Antonio**, common pain points were identified: inconsistent scheduling, staff turnover, and lack of integration between inventory, vendor deliveries, and staffing availability.  
 
 Our solution is an **integrated Smart Scheduling System** that:  

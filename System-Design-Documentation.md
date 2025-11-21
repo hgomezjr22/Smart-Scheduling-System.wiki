@@ -2,6 +2,8 @@
 
 This page contains all technical design artifacts for the Smart Scheduling System.
 
+**Note: These diagrams represent the full conceptual architecture of a future coded version. The current semester’s MVP is implemented in Bubble.io and focuses on core scheduling, availability, and confirmation workflows.**
+
 ## 1. ERD (Entity-Relationship Diagram)
 ```text
 +----------------+        1         *      +----------------+

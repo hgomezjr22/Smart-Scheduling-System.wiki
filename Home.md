@@ -17,6 +17,7 @@ Explore our project through the following sections:
 5. **[Technical Documentation](Technical_Documentation)** – System architecture details, implementation notes, and developer instructions.  
 6. **[Weekly Implementation Log](Weekly_Implementation_Log)** – Chronological log of tasks, progress, and team contributions.  
 7. **[Final Presentation & Report](Final_Presentation_Report)** – Slides and written report summarizing project outcomes.
+8. **[Screenshot Library](Screenshot_Library)** — Visual documentation of all system pages, UI layouts, workflows, and final demo screenshots.  
 
 ---
 

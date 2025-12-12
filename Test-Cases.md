@@ -29,8 +29,9 @@
 - User is automatically logged in.
 - User is routed to the correct dashboard based on role.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-01.png`, App Data → User record)
+**Actual Result:** **Pass   **
+**Evidence:**
+<img width="549" height="567" alt="Screenshot 2025-12-12 150944" src="https://github.com/user-attachments/assets/16947c3a-de46-4d5e-8f23-49f0ce614eda" />
 
 ---
 
@@ -50,8 +51,8 @@
 - User is authenticated and logged in.
 - User is routed to the correct dashboard (Manager → Manager Dashboard, Staff → Staff Dashboard).
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-02.png`)
+**Actual Result:**  **Fail  **
+**Evidence:** 
 
 ---
 
@@ -72,8 +73,9 @@
 - An error appears or login fails without redirect.
 - User remains on the login page.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-03.png`)
+**Actual Result:** **Pass **
+**Evidence:** 
+<img width="545" height="460" alt="image" src="https://github.com/user-attachments/assets/066cba31-5b45-4d60-b3eb-cb0e997acf3d" />
 
 ---
 
@@ -96,8 +98,10 @@
 - Staff routes to Staff dashboard.
 - Users cannot access the wrong dashboard.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-04_Manager.png`, `TC-04_Staff.png`)
+**Actual Result:** **Pass **
+**Evidence:** 
+<img width="1886" height="806" alt="image" src="https://github.com/user-attachments/assets/5d3e2fe1-8d5a-4435-876d-c19d0443a57a" />
+ , <img width="1372" height="584" alt="image" src="https://github.com/user-attachments/assets/ae2ee2e9-c5e6-46ca-9067-48f4047c79a8" />
 
 ---
 
@@ -122,8 +126,10 @@
 - Status is **Unassigned**.
 - Shift appears in the Manager’s shift list/calendar.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-05.png`, App Data → Shift record)
+**Actual Result:** **Pass **
+**Evidence:** <img width="1886" height="806" alt="image" src="https://github.com/user-attachments/assets/ae46344f-3716-4139-991e-739a98a33fbc" />
+<img width="1242" height="23" alt="image" src="https://github.com/user-attachments/assets/4b65e43d-bbbb-4c88-8529-ed9da7fc337d" />
+
 
 ---
 
@@ -147,8 +153,8 @@
 - Shift status updates to **Assigned**.
 - Assigned employee name is visible (if displayed).
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-06.png`, App Data → `assigned_employee` field)
+**Actual Result:** **Pass   **
+**Evidence:** <img width="1886" height="806" alt="image" src="https://github.com/user-attachments/assets/1ae7398d-0de9-4204-99be-38a26ef501ea" />
 
 ---
 
@@ -168,8 +174,8 @@
 - Staff can see assigned shift(s) matching their account.
 - Shift shows correct date/time (and position if applicable).
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-07.png`)
+**Actual Result:** **Pass  **
+**Evidence:** <img width="1371" height="609" alt="image" src="https://github.com/user-attachments/assets/68e96458-f180-47b3-b4ba-4f4edc4d7354" />
 
 ---
 
@@ -192,9 +198,8 @@
 - Availability record is created and linked to the staff user.
 - Entry appears in the availability list/repeating group.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-08.png`, App Data → Availability record)
-
+**Actual Result:** **Pass  **
+**Evidence:** <img width="1386" height="647" alt="image" src="https://github.com/user-attachments/assets/ffc9ca40-9126-4c5e-a26a-6d886fb9973b" />
 ---
 
 ## TC-09 — Staff Updates Existing Availability (Edit)
@@ -216,8 +221,8 @@
 - Availability record updates correctly (no duplicate unless designed).
 - Updated values display in the UI.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-09.png`)
+**Actual Result:** **Pass **
+**Evidence:** <img width="1476" height="681" alt="image" src="https://github.com/user-attachments/assets/3fe9c622-38bd-44e1-b24b-4b4b315603a5" />
 
 ---
 
@@ -238,49 +243,9 @@
 - `assigned_employee` references the correct staff user.
 - UI display matches stored data.
 
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-10_AppData.png`)
+**Actual Result:** **Pass **
+**Evidence:** <img width="1310" height="20" alt="image" src="https://github.com/user-attachments/assets/34653dee-54f0-41cc-a7f4-ddcb2069124e" />
 
 ---
 
-## TC-11 — Logout Ends Session
 
-**Objective:** Verify logout ends the session and prevents dashboard access.
-
-**Prerequisites:**
-- Logged in as any user
-
-**Steps:**
-1. Click **Log Out**.
-2. Attempt to access a dashboard directly (via URL or navigation).
-
-**Expected Result:**
-- User is logged out.
-- User is redirected to login/index page.
-- Dashboard does not load without authentication.
-
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-11.png`)
-
----
-
-## TC-12 — Shift Status Display (Assigned vs Unassigned)
-
-**Objective:** Verify shift status labels display correctly.
-
-**Prerequisites:**
-- At least one **Assigned** and one **Unassigned** shift exist
-
-**Steps:**
-1. Log in as **Manager**.
-2. View the shift list/calendar.
-3. Identify one assigned shift and one unassigned shift.
-4. Confirm UI labels match each shift’s stored status.
-
-**Expected Result:**
-- Assigned shifts show **Assigned**.
-- Unassigned shifts show **Unassigned**.
-- Labels remain correct after refresh/navigation.
-
-**Actual Result:** Pass / Fail  
-**Evidence:** (ex: `TC-12.png`)

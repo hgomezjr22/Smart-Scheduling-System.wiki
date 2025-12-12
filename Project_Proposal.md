@@ -17,6 +17,8 @@ The Smart Scheduling System project addresses **operational inefficiencies, sche
 
 Based on interviews with **5 restaurant managers in San Antonio**, common pain points were identified: inconsistent scheduling, staff turnover, and lack of integration between inventory, vendor deliveries, and staffing availability.  
 
+_While not all long-term integrations were implemented, the prototype demonstrates the core scheduling, availability, and role-based workflows validated through customer discovery._
+
 Our solution is an **integrated Smart Scheduling System** that:  
 - Streamlines staff management  
 - Automates shift scheduling  
@@ -50,6 +52,7 @@ Design and prototype a **web-based smart scheduling platform** that:
 ---
 
 ## Conceptual Drawing
+# Conceptual System Architecture (Future-State Design)
 <img width="540" height="609" alt="Screenshot 2025-11-12 at 10 46 48 PM" src="https://github.com/user-attachments/assets/c7ec11a9-e6f5-4557-869e-90da010e0e5e" />
 
 ---

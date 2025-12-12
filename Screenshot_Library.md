@@ -6,6 +6,7 @@ These screenshots provide visual evidence of system functionality and support th
 ---
 
 ## 🔐 Authentication & User Access
+
 - **Login Page  **
 
 <img width="713" height="660" alt="image" src="https://github.com/user-attachments/assets/b7c00c6f-546a-402b-bfd3-58ceab76b86b" />
@@ -24,6 +25,7 @@ These screenshots provide visual evidence of system functionality and support th
 * **Create Shift Workflow ** 
 
 <img width="370" height="445" alt="03_ShiftPopup" src="https://github.com/user-attachments/assets/fd2419e9-8f8d-4cbd-8a2a-b2cbf6d1c24f" />
+
 
 * **Assigned vs. Unassigned Shifts View ** 
 

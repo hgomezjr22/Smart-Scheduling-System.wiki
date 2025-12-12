@@ -246,6 +246,7 @@
 **Actual Result:** **Pass **
 **Evidence:** <img width="1310" height="20" alt="image" src="https://github.com/user-attachments/assets/34653dee-54f0-41cc-a7f4-ddcb2069124e" />
 
+_Screenshot confirms the staff user successfully saved availability and the updated time entries are immediately displayed on the Staff Availability page._
 ---
 
 
